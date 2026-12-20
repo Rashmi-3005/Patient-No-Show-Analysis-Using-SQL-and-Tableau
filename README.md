@@ -1,4 +1,3 @@
-# Patient-No-Show-Analysis-Using-SQL-and-Tableau
 
  <p align="center"><h1 align="center">Patient No-Show Analysis Using SQL & Tableau</h1></p> <!-- Optional: add a banner/icon here, e.g. <p align="center"><img src="images/banner.png" width="150"></p> -->
 
