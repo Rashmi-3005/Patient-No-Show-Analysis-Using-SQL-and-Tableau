@@ -1,8 +1,8 @@
 # Patient-No-Show-Analysis-Using-SQL-and-Tableau
 
  <p align="center"><h1 align="center">Patient No-Show Analysis Using SQL & Tableau</h1></p> <!-- Optional: add a banner/icon here, e.g. <p align="center"><img src="images/banner.png" width="150"></p> -->
-Business Problem:
 
+Business Problem:
 Missed appointments waste clinical capacity, lengthen waiting times for other patients and cost healthcare providers revenue. This project looks at 110,521 appointments from 62,298 patients across 81 neighbourhoods to find which patients, booking patterns and locations are linked to a higher risk of no-shows. The goal is to help clinics identify high-risk appointments, focus reminder and follow-up resources, and prevent avoidable no-shows.
 
 Data & Tools:
